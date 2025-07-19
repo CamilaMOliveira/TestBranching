@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ArrowLeft, Plus, Mail, Phone, Users } from "lucide-react";
+import { ArrowLeft, Plus, Mail, Phone, Users, LogOut } from "lucide-react";
 
 export default function GuestManagement() {
   const [, setLocation] = useLocation();
@@ -84,12 +84,21 @@ export default function GuestManagement() {
               </Button>
               <h1 className="heading text-xl font-bold text-gray-900">Gerenciar Convidados</h1>
             </div>
-            <Button 
-              onClick={() => setShowAddForm(true)}
-              className="bg-primary text-white hover:bg-primary/90"
-            >
-              <Plus className="mr-2 w-4 h-4" />Adicionar Convidado
-            </Button>
+            <div className="flex items-center space-x-4">
+              <Button 
+                onClick={() => setShowAddForm(true)}
+                className="bg-primary text-white hover:bg-primary/90"
+              >
+                <Plus className="mr-2 w-4 h-4" />Adicionar Convidado
+              </Button>
+              <Button 
+                variant="ghost"
+                onClick={() => setLocation('/')}
+                className="text-gray-600 hover:text-gray-800"
+              >
+                <LogOut className="mr-2 w-4 h-4" />Sair
+              </Button>
+            </div>
           </div>
         </div>
       </header>

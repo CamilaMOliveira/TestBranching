@@ -18,11 +18,11 @@ export default function Home() {
               <span className="text-white heading font-bold text-xl">BabyShower+</span>
             </div>
             <div className="hidden md:flex items-center space-x-6">
-              <a href="#" className="text-white/80 hover:text-white transition-colors">Como Funciona</a>
-              <a href="#" className="text-white/80 hover:text-white transition-colors">Exemplos</a>
+              <a href="#" className="text-white/90 hover:text-white transition-colors font-medium">Como Funciona</a>
+              <a href="#" className="text-white/90 hover:text-white transition-colors font-medium">Exemplos</a>
               <Button 
                 onClick={() => setLocation('/login')}
-                className="bg-white text-primary hover:bg-gray-50 transition-colors"
+                className="bg-white text-primary hover:bg-gray-100 transition-colors font-semibold px-6"
               >
                 Entrar
               </Button>
@@ -38,16 +38,16 @@ export default function Home() {
         {/* Hero Content */}
         <div className="flex-1 flex items-center justify-center px-4">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="heading text-white text-4xl md:text-6xl font-bold mb-6">
+            <h1 className="heading text-white text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
               Crie o Chá de Bebê dos seus sonhos
             </h1>
-            <p className="text-white/90 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+            <p className="text-white text-lg md:text-xl mb-8 max-w-2xl mx-auto drop-shadow-md font-medium">
               Uma plataforma completa para organizar seu chá de bebê com lista de presentes virtuais, confirmação de presença e muito mais.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 onClick={() => setLocation('/register')}
-                className="bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-50 transition-colors shadow-lg"
+                className="bg-white text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
                 size="lg"
               >
                 Criar Meu Chá de Bebê
@@ -55,7 +55,7 @@ export default function Home() {
               <Button 
                 onClick={() => setLocation('/event/1')}
                 variant="outline"
-                className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-primary transition-colors"
+                className="border-3 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-primary transition-all shadow-lg"
                 size="lg"
               >
                 Sou Convidado(a)
@@ -67,25 +67,25 @@ export default function Home() {
         {/* Features Preview */}
         <div className="p-6 lg:p-8">
           <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Card className="bg-white/20 backdrop-blur-sm border-none text-white text-center">
+            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
               <CardContent className="p-6">
-                <Gift className="mx-auto text-3xl mb-4 w-12 h-12" />
-                <h3 className="heading font-semibold text-lg mb-2">Lista de Presentes Virtual</h3>
-                <p className="text-white/80 text-sm">Presentes convertidos em crédito para os pais</p>
+                <Gift className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
+                <h3 className="heading font-bold text-lg mb-2">Lista de Presentes Virtual</h3>
+                <p className="text-white/95 text-sm font-medium">Presentes convertidos em crédito para os pais</p>
               </CardContent>
             </Card>
-            <Card className="bg-white/20 backdrop-blur-sm border-none text-white text-center">
+            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
               <CardContent className="p-6">
-                <Users className="mx-auto text-3xl mb-4 w-12 h-12" />
-                <h3 className="heading font-semibold text-lg mb-2">Confirmação de Presença</h3>
-                <p className="text-white/80 text-sm">Controle fácil de quantos convidados virão</p>
+                <Users className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
+                <h3 className="heading font-bold text-lg mb-2">Confirmação de Presença</h3>
+                <p className="text-white/95 text-sm font-medium">Controle fácil de quantos convidados virão</p>
               </CardContent>
             </Card>
-            <Card className="bg-white/20 backdrop-blur-sm border-none text-white text-center">
+            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
               <CardContent className="p-6">
-                <MapPin className="mx-auto text-3xl mb-4 w-12 h-12" />
-                <h3 className="heading font-semibold text-lg mb-2">Local do Evento</h3>
-                <p className="text-white/80 text-sm">Localização com integração ao Google Maps</p>
+                <MapPin className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
+                <h3 className="heading font-bold text-lg mb-2">Local do Evento</h3>
+                <p className="text-white/95 text-sm font-medium">Localização com integração ao Google Maps</p>
               </CardContent>
             </Card>
           </div>

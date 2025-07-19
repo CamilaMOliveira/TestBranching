@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
-import { ArrowLeft, MapPin, Clock, Car, Bus, Save } from "lucide-react";
+import { ArrowLeft, MapPin, Clock, Car, Bus, Save, LogOut } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export default function LocationManagement() {
@@ -62,12 +62,21 @@ export default function LocationManagement() {
               </Button>
               <h1 className="heading text-xl font-bold text-gray-900">Gerenciar Local do Evento</h1>
             </div>
-            <Button 
-              onClick={handleSave}
-              className="bg-primary text-white hover:bg-primary/90"
-            >
-              <Save className="mr-2 w-4 h-4" />Salvar Alterações
-            </Button>
+            <div className="flex items-center space-x-4">
+              <Button 
+                onClick={handleSave}
+                className="bg-primary text-white hover:bg-primary/90"
+              >
+                <Save className="mr-2 w-4 h-4" />Salvar Alterações
+              </Button>
+              <Button 
+                variant="ghost"
+                onClick={() => setLocation('/')}
+                className="text-gray-600 hover:text-gray-800"
+              >
+                <LogOut className="mr-2 w-4 h-4" />Sair
+              </Button>
+            </div>
           </div>
         </div>
       </header>

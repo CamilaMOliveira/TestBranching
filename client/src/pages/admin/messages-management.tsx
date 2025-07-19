@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { ArrowLeft, MessageSquare, Heart, Flag, Trash2, Eye, Filter } from "lucide-react";
+import { ArrowLeft, MessageSquare, Heart, Flag, Trash2, Eye, Filter, LogOut } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export default function MessagesManagement() {
@@ -197,6 +197,14 @@ export default function MessagesManagement() {
                   </Button>
                 </>
               )}
+              <Button 
+                variant="ghost"
+                onClick={() => setLocation('/')}
+                className="text-gray-600 hover:text-gray-800"
+                size="sm"
+              >
+                <LogOut className="mr-2 w-4 h-4" />Sair
+              </Button>
             </div>
           </div>
         </div>
