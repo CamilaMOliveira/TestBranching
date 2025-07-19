@@ -1,0 +1,79 @@
+Criar um site para cha de bebes/ cha de fraldas.
+
+Conceito:
+
+Durante a organização do chá de bebê, nosso querido amigo Rodolfo, achou 2 sites do mesmo estilo do ICasei, porém voltado para chá de bebês. 
+
+Ele achou a experiencia mediana.
+
+Nosso objetivo é tentar construir algo semelhante, dando foco principal na experiência do usuário para que irão montar o evento e para os usuários que irão comprar o produto ficticio. 
+
+O que se espera de um site de chá de fraldas?
+
+Site para os convidados
+
+Site para que os convidados possam ver as informações do evento, geralmente com a possibilidade de colocar uma música e uma foto de capa.
+
+Endereço do evento
+
+Página com a localização do evento, geralmente com um link para o Google Maps.
+
+Lista de presentes
+
+Página com uma lista de presentes virtuais. Esses presentes serão convertidos em crédito no final. A lista de presentes é selecionada à partir de um banco de dados com diversos valores.
+
+Lista de presença
+
+Página com a possibilidade de confirmar presença e informar a quantidade de pessoas que irão comparecer.
+
+Mural de recados
+
+Mural para se deixar recados para os pais.
+
+Requisitos
+
+Sistema de login
+
+Site para os convidados com customização
+
+Página para os convidados confirmarem presença com número de convidados
+
+Página para os convidados saberem o local da festa
+
+Página para os convidados darem presentes
+
+Página de controle do site (dashboard)
+
+Página para colocar o endereço da festa
+
+Página para verificar o número e nome dos convidados confirmados
+
+Página para adicionar presentes virtuais a lista de presentes
+
+MVP:
+
+Página Inicial
+
+Para os pais:
+
+Cadastro e login de usuário administrador do evento
+
+Cadastro do evento
+
+Cadastro da página do Evento e definição dos produtos virtuais
+
+Página com estatísticas de quanto já foi arrecadado e quantas pessoas irão ao evento
+
+Para quem vai ao evento:
+
+Confirmação de ida no evento
+
+Compra dos produtos virtuais
+
+Sistema de pagamento
+
+Email de confirmação da compra
+
+nao se preocupe com banco de dados ou backend nem nada, eu só quero as telas, faça simples redirects entre telas - tipo clicar em entrar e ir pra tela de login, clicar em login e ir pra tela como se tivesse logado, tudo com dados mockados, nao se preocupe em ter dados reais.
+
+faça a UI pensando em mobile-first, de uma forma que a UI fique boa tanto pra mobile quanto pra desktop
