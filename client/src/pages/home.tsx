@@ -54,8 +54,7 @@ export default function Home() {
               </Button>
               <Button 
                 onClick={() => setLocation('/event/1')}
-                variant="outline"
-                className="border-3 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-primary transition-all shadow-lg"
+                className="bg-white/20 border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-primary transition-all shadow-lg backdrop-blur-sm"
                 size="lg"
               >
                 Sou Convidado(a)
