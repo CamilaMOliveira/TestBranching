@@ -38,10 +38,10 @@ export default function Home() {
         {/* Hero Content */}
         <div className="flex-1 flex items-center justify-center px-4">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="heading text-white text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
+            <h1 className="heading text-white text-4xl md:text-6xl font-bold mb-6 drop-shadow-xl">
               Crie o Chá de Bebê dos seus sonhos
             </h1>
-            <p className="text-white text-lg md:text-xl mb-8 max-w-2xl mx-auto drop-shadow-md font-medium">
+            <p className="text-white/95 text-lg md:text-xl mb-8 max-w-2xl mx-auto drop-shadow-lg font-medium">
               Uma plataforma completa para organizar seu chá de bebê com lista de presentes virtuais, confirmação de presença e muito mais.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -67,25 +67,25 @@ export default function Home() {
         {/* Features Preview */}
         <div className="p-6 lg:p-8">
           <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
-              <CardContent className="p-6">
-                <Gift className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
-                <h3 className="heading font-bold text-lg mb-2">Lista de Presentes Virtual</h3>
-                <p className="text-white/95 text-sm font-medium">Presentes convertidos em crédito para os pais</p>
+            <Card className="bg-white/30 backdrop-blur-lg border-white/30 border text-white text-center hover:bg-white/35 transition-all shadow-xl">
+              <CardContent className="p-8">
+                <Gift className="mx-auto text-3xl mb-4 w-14 h-14 drop-shadow-md" />
+                <h3 className="heading font-bold text-lg mb-3">Lista de Presentes Virtual</h3>
+                <p className="text-white text-sm font-medium leading-relaxed">Presentes convertidos em crédito para os pais</p>
               </CardContent>
             </Card>
-            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
-              <CardContent className="p-6">
-                <Users className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
-                <h3 className="heading font-bold text-lg mb-2">Confirmação de Presença</h3>
-                <p className="text-white/95 text-sm font-medium">Controle fácil de quantos convidados virão</p>
+            <Card className="bg-white/30 backdrop-blur-lg border-white/30 border text-white text-center hover:bg-white/35 transition-all shadow-xl">
+              <CardContent className="p-8">
+                <Users className="mx-auto text-3xl mb-4 w-14 h-14 drop-shadow-md" />
+                <h3 className="heading font-bold text-lg mb-3">Confirmação de Presença</h3>
+                <p className="text-white text-sm font-medium leading-relaxed">Controle fácil de quantos convidados virão</p>
               </CardContent>
             </Card>
-            <Card className="bg-white/25 backdrop-blur-md border-white/20 border text-white text-center hover:bg-white/30 transition-all">
-              <CardContent className="p-6">
-                <MapPin className="mx-auto text-3xl mb-4 w-12 h-12 drop-shadow-sm" />
-                <h3 className="heading font-bold text-lg mb-2">Local do Evento</h3>
-                <p className="text-white/95 text-sm font-medium">Localização com integração ao Google Maps</p>
+            <Card className="bg-white/30 backdrop-blur-lg border-white/30 border text-white text-center hover:bg-white/35 transition-all shadow-xl">
+              <CardContent className="p-8">
+                <MapPin className="mx-auto text-3xl mb-4 w-14 h-14 drop-shadow-md" />
+                <h3 className="heading font-bold text-lg mb-3">Local do Evento</h3>
+                <p className="text-white text-sm font-medium leading-relaxed">Localização com integração ao Google Maps</p>
               </CardContent>
             </Card>
           </div>
