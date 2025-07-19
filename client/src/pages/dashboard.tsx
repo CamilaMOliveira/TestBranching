@@ -8,7 +8,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { Baby, Gift, Users, MessageSquare, ExternalLink, MapPin, LogOut, Settings, User } from "lucide-react";
+import { Baby, Gift, Users, MessageSquare, ExternalLink, MapPin, LogOut, Settings, User, Music } from "lucide-react";
 
 export default function Dashboard() {
   const [, setLocation] = useLocation();
@@ -180,6 +180,14 @@ export default function Dashboard() {
                 >
                   <MapPin className="text-primary text-2xl mb-2 w-8 h-8" />
                   <span className="text-sm font-medium text-gray-900">Local</span>
+                </Button>
+                <Button 
+                  variant="outline"
+                  onClick={() => setLocation('/admin/music')}
+                  className="p-4 h-auto flex-col border border-gray-200 rounded-xl hover:border-primary hover:bg-primary/5 transition-colors"
+                >
+                  <Music className="text-primary text-2xl mb-2 w-8 h-8" />
+                  <span className="text-sm font-medium text-gray-900">Música</span>
                 </Button>
                 <Button 
                   variant="outline"

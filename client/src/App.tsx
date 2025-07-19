@@ -20,6 +20,7 @@ import GiftManagement from "@/pages/admin/gift-management";
 import GuestManagement from "@/pages/admin/guest-management";
 import LocationManagement from "@/pages/admin/location-management";
 import MessagesManagement from "@/pages/admin/messages-management";
+import MusicManagement from "@/pages/admin/music-management";
 
 function Router() {
   return (
@@ -44,6 +45,7 @@ function Router() {
       <Route path="/admin/guests" component={GuestManagement} />
       <Route path="/admin/location" component={LocationManagement} />
       <Route path="/admin/messages" component={MessagesManagement} />
+      <Route path="/admin/music" component={MusicManagement} />
       
       <Route component={NotFound} />
     </Switch>
